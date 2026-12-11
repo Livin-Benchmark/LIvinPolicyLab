@@ -1,0 +1,20 @@
+policy_name: OmniNavPointNav
+protocol: ws
+host: 127.0.0.1
+port: 19017
+source_path: .model-sources/OmniNavPointNav
+model_path: checkpoints/OmniNavPointNav
+device: cuda:0
+observations:
+  task: [pointgoal]
+  state: [odometry]
+  cameras:
+    front: {fields: [color]}
+    left: {fields: [color]}
+    right: {fields: [color]}
+observation_fields:
+  rgb: [vision, front, color]
+  left_rgb: [vision, left, color]
+  right_rgb: [vision, right, color]
+  pointgoal: [task, pointgoal]
+  odometry: [state, odometry]

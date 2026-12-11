@@ -1,0 +1,25 @@
+policy_name: InternVLAN1NavDP
+protocol: ws
+host: 127.0.0.1
+port: 19014
+source_path: .model-sources/InternNav-InternVLAN1NavDP
+model_path: checkpoints/InternVLA-N1-w-NavDP/checkpoint
+backbone_path: checkpoints/InternVLA-N1-w-NavDP/backbone/depth_anything_v2_vits.pth
+plan_step_gap: 4
+# Include the first native point reaching either endpoint displacement or yaw.
+prefix_distance_m: 0.3
+prefix_yaw_degrees: 15.0
+depth_path: [vision, front, depth]
+look_down_rgb_path: [vision, down, color]
+look_down_depth_path: [vision, down, depth]
+observations:
+  cameras:
+    front:
+      fields: [color, depth]
+      depth: {min_depth: 0.0, max_depth: 10.0, out_of_range: clip, normalize_depth: false}
+    down:
+      fields: [color, depth]
+      depth: {min_depth: 0.0, max_depth: 10.0, out_of_range: clip, normalize_depth: false}
+observation_fields:
+  rgb: [vision, front, color]
+  instruction: [instruction]

@@ -1,0 +1,21 @@
+**/__pycache__/**
+.DS_Store
+**/*.egg-info/
+.cursor/*
+!.cursor/skills
+.claude/*
+!.claude/skills
+**/.venv/**
+/.venv-*/
+/.model-sources/
+/weights/
+**/checkpoints/**
+train_out/
+checkpoints/
+runs/
+Log/
+logs/
+
+# Local engineering notes and deployment records; not distribution content.
+/docs/
+/.scratch/

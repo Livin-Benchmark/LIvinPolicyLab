@@ -1,0 +1,21 @@
+policy_name: OpenRUA
+protocol: ws
+host: 127.0.0.1
+port: 19041
+observations:
+  cameras:
+    front:
+      fields: [color, depth, intrinsic_matrix, camera_to_base]
+      depth: {min_depth: 0.05, max_depth: 10.0, out_of_range: zero, normalize_depth: false}
+  state: [g1]
+observation_fields:
+  rgb: [vision, front, color]
+  instruction: [instruction]
+rua_env: .venv-openrua
+groot_source: ../third_party/groot_wbc
+result_dir: runs/openrua
+model: gpt-6-astra
+max_turns: 100
+max_bridge_requests: 4000
+episode_timeout_s: 3600
+steps_per_command: 5

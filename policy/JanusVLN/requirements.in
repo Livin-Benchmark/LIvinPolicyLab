@@ -1,0 +1,19 @@
+# Original runtime versions; training/Habitat packages are excluded.
+torch==2.5.1
+torchvision==0.20.1
+transformers==4.50.0
+accelerate==1.7.0
+numpy==1.26.4
+pillow==11.2.1
+qwen-vl-utils==0.0.10
+einops==0.8.1
+timm==1.0.15
+scipy==1.15.3
+# Shared service and native model imports.
+PyYAML==6.0.2
+opencv-python-headless==4.11.0.86
+websockets==15.0.1
+msgpack==1.1.0
+msgpack-numpy==0.4.8
+pydantic==2.11.7
+setuptools==75.8.2

@@ -1,0 +1,1 @@
+"""LightNav inference adapter."""

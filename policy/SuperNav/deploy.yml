@@ -1,0 +1,55 @@
+policy_name: SuperNav
+protocol: ws
+host: 127.0.0.1
+port: 19031
+# Four views relative to the current heading, as in SuperNav's four-view protocol.
+observations:
+  cameras:
+    front:
+      fields: [color, intrinsic_matrix, camera_to_base]
+    right:
+      fields: [color, intrinsic_matrix, camera_to_base]
+    back:
+      fields: [color, intrinsic_matrix, camera_to_base]
+    left:
+      fields: [color, intrinsic_matrix, camera_to_base]
+observation_fields:
+  rgb: [vision, front, color]
+  instruction: [instruction]
+source_path: .model-sources/SuperNav
+supernav_env: .venv-supernav
+result_dir: runs/supernav
+agent:
+  client: codex
+  command: codex
+  provider_mode: user          # current Codex login and provider
+  model: gpt-6-astra
+  reasoning_effort: medium
+  timeout_s: 3600
+  mcp_tool_timeout_s: 600
+movement: visual_point
+# Official geo-based-executor Skills with the Livin geometry/physical backend.
+native_skills: true
+native_geometry: true
+# Physical controller tolerance; native turn increment remains 10 degrees.
+native_turn_tolerance_degrees: 1.0
+action_limits:
+  max_control_steps: 1000
+  progress_window_steps: 100
+  min_translation_m: 0.03
+  min_rotation_rad: 0.05
+# Local privileged collision geometry; no task targets or GT route.
+geometry_backend: collision
+geometry:
+  cell_size_m: 0.03
+  map_radius_m: 3.0
+  robot_radius_m: 0.135
+  safety_margin_m: 0.0
+  obstacle_min_height_m: 0.15
+  robot_height_m: 1.5
+  pixel_stride: 4
+  max_hop_m: 1.5
+  standoff_m: 0.7
+  max_goal_snap_m: 0.75
+  min_motion_m: 0.2
+agent_exit_grace_s: 60

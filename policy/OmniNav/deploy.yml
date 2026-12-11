@@ -1,0 +1,18 @@
+policy_name: OmniNav
+protocol: ws
+host: 127.0.0.1
+port: 19015
+source_path: .model-sources/OmniNav
+model_path: checkpoints/OmniNav
+observations:
+  cameras:
+    front:
+      fields: [color]
+    left:
+      fields: [color]
+    right:
+      fields: [color]
+  state: [odometry]
+observation_fields:
+  rgb: [vision, front, color]
+  instruction: [instruction]

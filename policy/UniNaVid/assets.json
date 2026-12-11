@@ -1,0 +1,67 @@
+{
+  "checkpoint_repo": "https://huggingface.co/Jzzhang/Uni-NaVid",
+  "checkpoint_revision": "0437222534b2a19abeb20710bfd53c44c5bf3dd4",
+  "files": {
+    "uninavid-7b-full-224-video-fps-1-grid-2/added_tokens.json": {
+      "size": 166,
+      "sha256": "aeafd330d1b60f4c73cd68f669f59ae6e66023772187b64f32dfec8fb9d58a07"
+    },
+    "uninavid-7b-full-224-video-fps-1-grid-2/config.json": {
+      "size": 1250,
+      "sha256": "88d0197c25e1ab65c28566a495be1dd901d6ff53e0b2f4a5caa54eea7907d74c"
+    },
+    "uninavid-7b-full-224-video-fps-1-grid-2/generation_config.json": {
+      "size": 162,
+      "sha256": "2b4818acc825ace1ce4a9daed9838645d103990a451adba4bc90696e38d3fc1f"
+    },
+    "uninavid-7b-full-224-video-fps-1-grid-2/pytorch_model-00001-of-00002.bin": {
+      "size": 9976680638,
+      "sha256": "f187421f7cf15151de2a05075f1ceccd0ff4958ab61bf52f9b1c3152aab8b838"
+    },
+    "uninavid-7b-full-224-video-fps-1-grid-2/pytorch_model-00002-of-00002.bin": {
+      "size": 5517439390,
+      "sha256": "8e892b7e4697c9024c328ebf93c99113a829b0ca5f1318de0c77903c4f23d1ac"
+    },
+    "uninavid-7b-full-224-video-fps-1-grid-2/pytorch_model.bin.index.json": {
+      "size": 77263,
+      "sha256": "4fcf81599e6ea8d69ceda8acf3b72d1815ee091bd280d2142bb30157ad595a3b"
+    },
+    "uninavid-7b-full-224-video-fps-1-grid-2/special_tokens_map.json": {
+      "size": 438,
+      "sha256": "719833ff26ac897a3ec8ed946028a135de2a351470af59b4008744ab1f0ee9b7"
+    },
+    "uninavid-7b-full-224-video-fps-1-grid-2/tokenizer.model": {
+      "size": 499723,
+      "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+    },
+    "uninavid-7b-full-224-video-fps-1-grid-2/tokenizer_config.json": {
+      "size": 749,
+      "sha256": "cf01145c6de57f061991ff871e85d0402c38481f968daea8874c431cd0c7740f"
+    },
+    "uninavid-7b-full-224-video-fps-1-grid-2/trainer_state.json": {
+      "size": 659517,
+      "sha256": "42f712bd062246fd2dbc4305dc55cdc1d735f5dbcccf9c82076fa12f1888a7f2"
+    },
+    "uninavid-7b-full-224-video-fps-1-grid-2/training_args.bin": {
+      "size": 5627,
+      "sha256": "8b6e35dee57102a24b6a1d25668fe322cef022d97cbfbe35eca8d22513e016fe"
+    },
+    "eva_vit_g.pth": {
+      "size": 2025249237,
+      "sha256": "99d2bb36c6b52c94fe6e2e12373afb27de57ae81378c3d8c53bf0e83b0f4275f"
+    },
+    "processor/clip-patch14-224/config.json": {
+      "size": 4519,
+      "sha256": "8a09b467700c58138c29d53c605b34ebc69beaadd13274a8a2af8ad2c2f4032a"
+    },
+    "processor/clip-patch14-224/preprocessor_config.json": {
+      "size": 316,
+      "sha256": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd"
+    }
+  },
+  "additional_sources": {
+    "eva_vit_g.pth": "https://storage.googleapis.com/sfr-vision-language-research/LAVIS/models/BLIP2/eva_vit_g.pth"
+  },
+  "source_repo": "https://github.com/jzhzhang/Uni-NaVid",
+  "source_revision": "79ef5ea3fea14c205342d1ab070563d84c7a966a"
+}

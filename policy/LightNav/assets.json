@@ -1,0 +1,90 @@
+{
+  "files": {
+    ".gitattributes": {
+      "size": 1623,
+      "sha256": "66cdf227077670363bad41f4d543b469dfc724889f4411a846e6a5ccc0b10cec"
+    },
+    "README.md": {
+      "size": 3867,
+      "sha256": "43cc7b6f2ac5e57fd2ce68d9527feeb719eb769a1dcb6d9651a939b598be4e0f"
+    },
+    "action_tokenizer/alpha_per_source.json": {
+      "size": 97,
+      "sha256": "1f2eb837d18b17073730e22cbaf6efd0b49d580c9d8ff8be41605e8fa58dfa54"
+    },
+    "action_tokenizer/codebook_l0.npy": {
+      "size": 30848,
+      "sha256": "daaea83b3ae4637a042d1f61b34a687870d735ef709689e02c1e43d39aab6e16"
+    },
+    "action_tokenizer/codebook_l1.npy": {
+      "size": 30848,
+      "sha256": "dfde603f96b333cda4c676613ac2f772cec3906a8dbbb7a7415bfeb4aa04e4bf"
+    },
+    "action_tokenizer/codebook_l2.npy": {
+      "size": 30848,
+      "sha256": "2a7b186159bc9375997535008028930efe09c9b239a522639aff6febfac6c51c"
+    },
+    "action_tokenizer/distance_l0.npy": {
+      "size": 262272,
+      "sha256": "c52ba050dee23d720a805630eb9ff2530437cf6f0acc9de2ffd5b5658f6fb232"
+    },
+    "action_tokenizer/distance_l1.npy": {
+      "size": 262272,
+      "sha256": "4468921632e795389edf00bdb879bbf1670f4ed1e0a001649d7350a4e7669f5d"
+    },
+    "action_tokenizer/distance_l2.npy": {
+      "size": 262272,
+      "sha256": "27c0ed18606d53cfb5c47f8f822345c2c509c30979ad106607bd610125d0b509"
+    },
+    "action_tokenizer/jacobian_weights.npy": {
+      "size": 248,
+      "sha256": "43872af8deba9986c40da98b8511f5b94b3353a053132b22f7a190b2d7cf9feb"
+    },
+    "action_tokenizer/manifest.json": {
+      "size": 1003,
+      "sha256": "00d77ae028edf59e0ce68b49122dd0a60da527f48508f5ee335a580993a12864"
+    },
+    "chat_template.jinja": {
+      "size": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4"
+    },
+    "config.json": {
+      "size": 1844,
+      "sha256": "0e047b5e9ae7981cf0066e74d8b655a2f49d7d7965c25fca386f9eea80b63e58"
+    },
+    "eval_config.json": {
+      "size": 2597,
+      "sha256": "7f475edbef4a13d2db99fa12eff5e9dedf48916969ec777f75e6e85e2a492b57"
+    },
+    "model-00001-of-00001.safetensors": {
+      "size": 9695744034,
+      "sha256": "ffc4a925378a881afa761865048eb8d07c55cacf5eaf66548b6641c39f67af18"
+    },
+    "model.safetensors.index.json": {
+      "size": 64799,
+      "sha256": "d725f1a587bde70cdf16ae5e1e672ff13cada2740c11baf13fbcff49dd7e00b1"
+    },
+    "processor_config.json": {
+      "size": 1195,
+      "sha256": "ac89ec99ea773dc28f5b217edec5947120071ad5b9edcd48d3843ecc63b9877e"
+    },
+    "tokenizer.json": {
+      "size": 12240884,
+      "sha256": "5ef513b0453e878d3ef6c1c3a51a11403a404358b763f4d83e23b2c3815f2ab6"
+    },
+    "tokenizer_config.json": {
+      "size": 62758,
+      "sha256": "8e8e879bfe8a52ececc118c9b80a48240ab35ff01a8be88d9a071df7ee7c4803"
+    },
+    "wechat_group.png": {
+      "size": 340659,
+      "sha256": "29c07f5b1b640473ae72f5d067b78360e70abb727e54520c1e177ce6f8a89252"
+    }
+  },
+  "checkpoint_repo": "https://huggingface.co/LightOriginsHQ/LightNav-0",
+  "checkpoint_revision": "826dc5fbfa37afa8293d2e336d329b6ffc0bfb64",
+  "model_identity": "LightNav-0",
+  "source_repo": "https://github.com/lightorigins/LightNav-0",
+  "source_revision": "3015508b70fb6e30bbd66701e94c9b916dcb8df8",
+  "license": "Apache-2.0"
+}

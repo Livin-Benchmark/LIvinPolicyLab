@@ -1,0 +1,1 @@
+"""Uni-NaVid inference adapter."""

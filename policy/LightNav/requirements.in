@@ -1,0 +1,16 @@
+# Native HF recipe at LightNav-0 3015508; CUDA 12.8 supports this host's L40.
+torch==2.10.0
+torchvision==0.25.0
+transformers==5.8.0
+tokenizers==0.22.2
+safetensors==0.7.0
+numpy==2.2.6
+pillow==12.2.0
+pyyaml==6.0.3
+websockets==15.0.1
+# Shared LivinPolicyLab transport.
+opencv-python-headless==4.13.0.92
+msgpack==1.1.2
+msgpack-numpy==0.4.8
+pydantic==2.12.5
+setuptools==82.0.1

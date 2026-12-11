@@ -1,0 +1,21 @@
+policy_name: NavDP
+protocol: ws
+host: 127.0.0.1
+port: 19016
+source_path: .model-sources/NavDP/baselines/navdp
+model_path: checkpoints/NavDP/navdp_pretrain.ckpt
+device: cuda:0
+critic_threshold: -3.0
+prefix_distance_m: 0.3
+prefix_yaw_degrees: 15.0
+observations:
+  task: [pointgoal]
+  cameras:
+    front:
+      fields: [color, depth, camera_to_base]
+      depth: {min_depth: 0.0, max_depth: 10.0, out_of_range: zero, normalize_depth: false}
+observation_fields:
+  rgb: [vision, front, color]
+  depth: [vision, front, depth]
+  camera_to_base: [vision, front, camera_to_base]
+  pointgoal: [task, pointgoal]

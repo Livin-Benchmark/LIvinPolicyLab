@@ -1,0 +1,2 @@
+# Keep RUA's openai-codex==0.147.0 SDK/event adapter; Astra rejects its old CLI.
+openai-codex-cli-bin==0.168.0

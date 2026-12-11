@@ -1,0 +1,115 @@
+{
+  "source_revision": "7a5c62400ac45b313d9b709c740b64191556a242",
+  "sources": [
+    {
+      "repo_id": "InternRobotics/InternVLA-N1-w-NavDP",
+      "revision": "6d48df24da45e8b31fdcef9572bbcbf68c0baf64",
+      "directory": "checkpoint",
+      "files": [
+        {
+          "name": "README.md",
+          "size": 4754,
+          "algorithm": "sha1",
+          "hash": "e8e6c92969b89e410d9606211cc845e85132db69"
+        },
+        {
+          "name": "added_tokens.json",
+          "size": 666,
+          "algorithm": "sha1",
+          "hash": "fbbb571db4032e3c60ea775f9c9a1d46e690a25a"
+        },
+        {
+          "name": "chat_template.json",
+          "size": 1050,
+          "algorithm": "sha1",
+          "hash": "732bd68bc5427d1fb6c06a59b3bf2456b2155d24"
+        },
+        {
+          "name": "config.json",
+          "size": 1545,
+          "algorithm": "sha1",
+          "hash": "93df8d39d057eb2fa1e6a58b3bd878bdfa1e5b3b"
+        },
+        {
+          "name": "generation_config.json",
+          "size": 290,
+          "algorithm": "sha1",
+          "hash": "a56bfb972fcf0da83cad88650c1fcdf70673fd94"
+        },
+        {
+          "name": "merges.txt",
+          "size": 1671853,
+          "algorithm": "sha1",
+          "hash": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7"
+        },
+        {
+          "name": "model-00001-of-00004.safetensors",
+          "size": 4965433544,
+          "algorithm": "sha256",
+          "hash": "6fe1b01f59d3e8219170b361815826cfefe887a1d9f5593c5b3ca2b3060f2b12"
+        },
+        {
+          "name": "model-00002-of-00004.safetensors",
+          "size": 4991495816,
+          "algorithm": "sha256",
+          "hash": "5f428e520713b4e69127fd7bda6b1b2e102a49b3413c5b66a86cf7dd7ec33353"
+        },
+        {
+          "name": "model-00003-of-00004.safetensors",
+          "size": 4932751040,
+          "algorithm": "sha256",
+          "hash": "065ccb104faf4dd6b5c408fd56d2a36e7ba91aa2d0165897cf2c9143b10144be"
+        },
+        {
+          "name": "model-00004-of-00004.safetensors",
+          "size": 1887617612,
+          "algorithm": "sha256",
+          "hash": "3baad5db1f0eb82a09c0a68c3aa769afc851e41d523bcc79817924b99a86e905"
+        },
+        {
+          "name": "model.safetensors.index.json",
+          "size": 128140,
+          "algorithm": "sha1",
+          "hash": "42ebf31d94c78a5172da624486e43741b56a30ec"
+        },
+        {
+          "name": "preprocessor_config.json",
+          "size": 575,
+          "algorithm": "sha1",
+          "hash": "ee08cdd031dd2f138ce236b0c995b34b4b34a6a4"
+        },
+        {
+          "name": "special_tokens_map.json",
+          "size": 750,
+          "algorithm": "sha1",
+          "hash": "fd6fcfd8cba0849143f1eea7b16b7d8d03a87f79"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 7560,
+          "algorithm": "sha1",
+          "hash": "2c6dc3d578c986a1bc9079a4859fd031d1d46c99"
+        },
+        {
+          "name": "vocab.json",
+          "size": 3383407,
+          "algorithm": "sha1",
+          "hash": "6bce3a0a3866c4791a74d83d78f6824c3af64ec3"
+        }
+      ]
+    },
+    {
+      "repo_id": "depth-anything/Depth-Anything-V2-Small",
+      "revision": "03876f8651c73a60fe4c2c48294e09fcb6838fcf",
+      "directory": "backbone",
+      "files": [
+        {
+          "name": "depth_anything_v2_vits.pth",
+          "size": 99218434,
+          "algorithm": "sha256",
+          "hash": "715fade13be8f229f8a70cc02066f656f2423a59effd0579197bbf57860e1378"
+        }
+      ]
+    }
+  ]
+}

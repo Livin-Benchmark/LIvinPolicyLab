@@ -1,0 +1,22 @@
+policy_name: XNavDP
+protocol: ws
+host: 127.0.0.1
+port: 19018
+source_path: .model-sources/XNavDP/baselines/x-navdp/eval/src
+model_path: checkpoints/XNavDP/x-navdp_posttrain.ckpt
+device: cuda:0
+embodiment: humanoid
+prefix_distance_m: 0.3
+prefix_yaw_degrees: 15.0
+observations:
+  task: [pointgoal]
+  state: [odometry]
+  cameras:
+    front:
+      fields: [color, depth]
+      depth: {min_depth: 0.0, max_depth: 10.0, out_of_range: zero, normalize_depth: false}
+observation_fields:
+  rgb: [vision, front, color]
+  depth: [vision, front, depth]
+  pointgoal: [task, pointgoal]
+  odometry: [state, odometry]

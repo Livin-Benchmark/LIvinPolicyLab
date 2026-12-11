@@ -1,0 +1,108 @@
+{
+  "model": "JanusVLN_Base",
+  "source_repository": "https://github.com/MIV-XJTU/JanusVLN",
+  "source_revision": "8cfe3129f7af4ca276bd5e38f1fae7e5367a09ec",
+  "checkpoint_repository": "misstl/JanusVLN_Base",
+  "checkpoint_revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509",
+  "provider": "modelscope",
+  "files": {
+    "README.md": {
+      "size": 1405,
+      "sha256": "5b770fce26e27647da9d9c59769a1a31f6e854dc8e084e20800a2b104c01af5b",
+      "revision": "1f58206b8e6c868fe49bbfdcb63c0a951290f20e"
+    },
+    "added_tokens.json": {
+      "size": 605,
+      "sha256": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+      "revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509"
+    },
+    "chat_template.json": {
+      "size": 1050,
+      "sha256": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+      "revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509"
+    },
+    "config.json": {
+      "size": 1593,
+      "sha256": "0c09892b9f9da333f256172721bf447ae4b4ea0a7489660d69bfab5f9cdd9c22",
+      "revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509"
+    },
+    "configuration.json": {
+      "size": 41,
+      "sha256": "4a55aca9c995283f01920a2af0b8b0af072e1fbc3a3db36e12fb3f95382d7ab5",
+      "revision": "70337884386e2394951cdf72b32966f7ae6b8208"
+    },
+    "generation_config.json": {
+      "size": 214,
+      "sha256": "bd06fb24f9dacf0fdbff8d4b27dca476f0aa6cffe153bc884698244927faff52",
+      "revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509"
+    },
+    "merges.txt": {
+      "size": 1671853,
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+      "revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509"
+    },
+    "model-00001-of-00004.safetensors": {
+      "size": 4987789044,
+      "sha256": "f824d199a3f2a0fefbdcf152ee94a4aee04a01fcfa0abfa999fb702882588ad0",
+      "revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509"
+    },
+    "model-00002-of-00004.safetensors": {
+      "size": 4958441168,
+      "sha256": "d1caf4f07ec967564af42689ebeb57ea8aa061025f5b0ce7ed4ce11cad8532af",
+      "revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509"
+    },
+    "model-00003-of-00004.safetensors": {
+      "size": 4991495888,
+      "sha256": "06b95654f23e754b8dea61462964c14104c40c6b0a7bbeec063671465ae78037",
+      "revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509"
+    },
+    "model-00004-of-00004.safetensors": {
+      "size": 3692182944,
+      "sha256": "0859acd2277e8054711746eb5d5d0f1a1e689ca120e121b8c8626cc2fa709f4e",
+      "revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509"
+    },
+    "model.safetensors.index.json": {
+      "size": 178998,
+      "sha256": "ae5ff5befc0f584831bb103b73826677795b612a039f09b43b0638a14b0d4148",
+      "revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509"
+    },
+    "preprocessor_config.json": {
+      "size": 573,
+      "sha256": "5bda285dd05b1407f4be2e25f12beb3d4d03cdbbfabb511376173403a9ea8bd8",
+      "revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509"
+    },
+    "special_tokens_map.json": {
+      "size": 613,
+      "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+      "revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509"
+    },
+    "tokenizer_config.json": {
+      "size": 5761,
+      "sha256": "a6523af14358f313effbfbf1b16591583e1bcc9ade80265e85f700954bf2ce32",
+      "revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509"
+    },
+    "vocab.json": {
+      "size": 3383407,
+      "sha256": "87a257b04b17642a0688c98cd1df89c398bda4fee532d6f88b38a659ecb4ac8d",
+      "revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509"
+    }
+  },
+  "excluded_training_files": {
+    "train.log": {
+      "size": 564007,
+      "sha256": "4ef05b03e1b73a038209faaeddf6c431f92cdc3ae8e021a5b27ce3f219b6cee6",
+      "revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509"
+    },
+    "trainer_state.json": {
+      "size": 83417,
+      "sha256": "f79c5fbdafceb2be8398c298f88828b8525386a8576b930f20ae869eccc44484",
+      "revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509"
+    },
+    "training_args.bin": {
+      "size": 7160,
+      "sha256": "ce0e25736b4c39aeb1e2f4845fe0b3e8a169d4b3e168e28d309c1559265b0c24",
+      "revision": "33f932a4ea6bdc34afca9f5b79a8b4537cd02509"
+    }
+  },
+  "excluded_training_files_note": "Not required by inference. Extra train.log download failed its published SHA-256; do not treat these training records as verified runtime assets."
+}

@@ -1,0 +1,15 @@
+policy_name: JanusVLN
+protocol: ws
+host: 127.0.0.1
+port: 19008
+source_path: .model-sources/JanusVLN
+model_path: checkpoints/JanusVLN/checkpoint
+num_history: 8
+observations:
+  cameras:
+    front:
+      fields: [color]
+observation_fields:
+  rgb: [vision, front, color]
+  instruction: [instruction]
+# base_link: x forward meters, y left meters, yaw CCW radians.

@@ -1,0 +1,15 @@
+policy_name: LightNav
+protocol: ws
+host: 127.0.0.1
+port: 19001
+# Official LightNav-0 checkpoint; launch wrapper supplies configurable absolute path.
+model_path: checkpoints/LightNav
+backend: hf
+device: cuda
+observations:
+  cameras:
+    front:
+      fields: [color]
+observation_fields:
+  rgb: [vision, front, color]
+  instruction: [instruction]
